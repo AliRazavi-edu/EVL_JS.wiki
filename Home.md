@@ -1,1 +1,2 @@
-Welcome to the EVL_JS wiki!
+1. [نحوه نصب روی سیستم](./%D9%86%D8%B5%D8%A8-%D8%B1%D9%88%DB%8C-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85)
+2. 
